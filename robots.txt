@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://www.tungjajing.com/sitemap.xml
+Sitemap: https://loancustomercare.github.io/flexrupee-loan-app/sitemap.xml
