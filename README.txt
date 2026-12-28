@@ -4,7 +4,7 @@ Title: FlexRupee Flexi Credit Loan App
 Customer Support: 7667142217 (Call & WhatsApp)
 Email: loanrepayment446@gmail.com
 Repayment Link: https://loanrepaymentapp.github.io/LoanAppPayment/
-Canonical Domain: https://www.tungjajing.com/
+Canonical Domain: https://loancustomercare.github.io/flexrupee-loan-app/
 
 Upload the CONTENTS of this folder to your hosting public_html directory.
 Keep the assets/ folder structure intact.
